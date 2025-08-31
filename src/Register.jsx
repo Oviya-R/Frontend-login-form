@@ -19,7 +19,7 @@ function Register() {
   function register(e) {
     e.preventDefault();
     axios
-      .post("http://localhost:3000/register", { username: user, password: pass })
+      .post("https://backend-login-form-fi46.onrender.com/register", { username: user, password: pass })
       .then((res) => {
         if (res.data.success) {
           alert("Registered Successfully ✅");

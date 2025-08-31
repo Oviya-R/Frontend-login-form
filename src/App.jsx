@@ -16,7 +16,7 @@ function App() {
 
   function check(e) {
     e.preventDefault();
-    axios.get(`http://localhost:3000/login?username=${user}&password=${pass}`)
+    axios.get(`https://backend-login-form-fi46.onrender.com/login?username=${user}&password=${pass}`)
       .then((data) => {
         if (data.data === true) {
           alert("Login Successful");
